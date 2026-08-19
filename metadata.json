@@ -1,0 +1,6 @@
+{
+  "name": "DriveTube AI — Google Drive to YouTube Automation Agent",
+  "description": "Production-ready automation system connecting Google Drive and YouTube to automatically process and publish videos with Gemini AI metadata, self-healing AutoFix AI, and scheduled upload workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

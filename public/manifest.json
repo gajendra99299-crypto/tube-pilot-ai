@@ -1,0 +1,58 @@
+{
+  "name": "DriveTube AI — Google Drive to YouTube Automation Agent",
+  "short_name": "DriveTube AI",
+  "description": "Autonomous 24/7 cloud-hosted YouTube publishing engine from Google Drive with Gemini AI SEO metadata and persistent backend scheduler.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#dc2626",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["productivity", "utilities", "video"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View publishing metrics & active queue",
+      "url": "/?tab=dashboard",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Upload Queue",
+      "short_name": "Queue",
+      "description": "Manage pending & scheduled video uploads",
+      "url": "/?tab=queue",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "System Status",
+      "short_name": "Status",
+      "description": "Check 24/7 server worker and scheduler heartbeat",
+      "url": "/?tab=status",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Scheduler",
+      "short_name": "Scheduler",
+      "description": "Configure daily upload times & timezone",
+      "url": "/?tab=scheduler",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    }
+  ]
+}
